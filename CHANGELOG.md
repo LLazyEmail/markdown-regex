@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.2.5
+
+### Patch Changes
+
+- 0eee228: chore(deps): update dependency @types/node to v26.6.11 (#442)
+
 ## 2.2.4
 
 ### Patch Changes
