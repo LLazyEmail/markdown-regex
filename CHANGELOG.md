@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.2.7
+
+### Patch Changes
+
+- 795fa1d: chore(deps): update dependency @changesets/cli to v3.1.0 (#449)
+
 ## 2.2.6
 
 ### Patch Changes
