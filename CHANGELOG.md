@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.2.8
+
+### Patch Changes
+
+- f942e75: chore(deps): update dependency glob to v15 (#454)
+
 ## 2.2.7
 
 ### Patch Changes
