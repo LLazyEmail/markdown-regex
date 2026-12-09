@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.2.10
+
+### Patch Changes
+
+- ec7fc75: chore(deps): bump cross-spawn from 7.0.6 to 7.1.2 (#459)
+
 ## 2.2.9
 
 ### Patch Changes
