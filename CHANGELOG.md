@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.2.11
+
+### Patch Changes
+
+- 7c3c5c1: chore(deps): update dependency globals to v17.15.0 (#456)
+
 ## 2.2.10
 
 ### Patch Changes
