@@ -1,5 +1,9 @@
 # @markdown-regex/blocks
 
+## 2.2.10
+
+No changes in this release.
+
 ## 2.2.9
 
 No changes in this release.
