@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.2.12
+
+### Patch Changes
+
+- b076cca: chore(deps): update dependency typescript-eslint to v8.75.0 (#465)
+
 ## 2.2.11
 
 ### Patch Changes
