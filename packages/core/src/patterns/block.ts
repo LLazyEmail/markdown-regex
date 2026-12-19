@@ -53,7 +53,7 @@ export const REGEXP_OL_LIST = /(?:^|\r\n|\r|\n)\d+\.(.*)/gm;
  * Captures: [1] fence chars, [2] language, [3] body.
  */
 export const REGEXP_FENCED_CODE =
-  /(?:^|\n)(`{3,}|~{3,})([\w-]*)\r?\n([\s\S]*?)\r?\n\1(?=\n|$)/g;
+  /(?:^|\n)(`{3,}|~{3,})([\w-]*)\r?\n([\s\S]*?)\r?\n\1(?=\r?\n|\r|$)/g;
 
 /**
  * Matches raw HTML tags including closing and self-closing forms.
