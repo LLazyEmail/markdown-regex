@@ -5,13 +5,20 @@
  * helpers and return JSON content blocks.
  *
  * Run after build (typecheck only is fine): the functions below are pure.
+ *
+ *   npm run build && node examples/mcp-tool-shape.ts
+ *
+ * The import points at the built `dist/index.js` (with an explicit `.js`
+ * extension) so the file also runs under Node's native TypeScript stripping
+ * (Node >= 22.18 / 24), which does not resolve extensionless specifiers.
+ * Vitest and `tsc` resolve the same path.
  */
 import {
   extract,
   extractHeaders,
   extractImages,
   extractLinks,
-} from '../src/index';
+} from '../dist/index.js';
 
 export type MarkdownExtractMode = 'links' | 'headers' | 'images' | 'all';
 
