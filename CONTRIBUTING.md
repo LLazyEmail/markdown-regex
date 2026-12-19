@@ -35,8 +35,8 @@ Do not put a `.js` mirror next to a `.ts` file.
 
 ## Tests
 
-The live suite is **Vitest**. Only `tests/**/*.test.ts` is collected.
-Leftover `tests/**/*.test.js` files are not part of CI.
+The live suite is **Vitest**. It collects `tests/**/*.test.ts` and
+`packages/*/tests/**/*.test.ts`.
 
 ## Pull requests
 
