@@ -170,6 +170,11 @@ Copy-paste samples under [`examples/recipes/`](./examples/recipes/):
 - Links → JSON: `examples/recipes/links-only.mjs`
 - Header TOC: `examples/recipes/toc-headers.mjs`
 - Code-aware vs raw regex: `examples/recipes/strip-code-then-match.mjs`
+- Frontmatter + custom blocks: `examples/recipes/frontmatter-and-blocks.mjs`
+- Docs audit (missing alt text, duplicate headers, skipped levels): `examples/recipes/doc-audit.mjs`
+- Shared `.lastIndex` vs regex factories: `examples/recipes/fresh-regex-factories.mjs`
+- JSON CLI in a shell script: `examples/recipes/cli-usage.sh`
+- Overview of all runnable examples: [`examples/basic-usage.js`](./examples/basic-usage.js) · [`examples/recipes/README.md`](./examples/recipes/README.md)
 
 ## CLI
 

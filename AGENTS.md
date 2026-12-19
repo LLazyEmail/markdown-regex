@@ -99,3 +99,20 @@ Only the public `markdown-regex` package is published; private workspace package
 
 Drop a folder under `fixtures/real-world/<name>/` with `input.md`, then run `pnpm test:fixtures:update`.
 See `fixtures/README.md`. Suite is separate from unit tests (`pnpm test`).
+
+## Runnable examples
+
+`examples/` holds runnable samples that import the **built** package from `dist/`,
+so run `pnpm run build` first:
+
+- `examples/basic-usage.js` — every `REGEXP_*` constant via `String.prototype.match`.
+- `examples/mcp-tool-shape.ts` — MCP-style tool returning JSON text content (covered by `tests/mcp-tool-shape.test.ts`).
+- `examples/recipes/` — copy-paste recipes; see [`examples/recipes/README.md`](./examples/recipes/README.md).
+  `frontmatter-and-blocks.mjs`, `doc-audit.mjs`, `fresh-regex-factories.mjs` and
+  `cli-usage.sh` assert their expected output and exit non-zero on drift.
+
+To smoke-test them after a build:
+
+```bash
+for f in examples/recipes/*.mjs examples/*.js; do node "$f" > /dev/null || echo "FAILED $f"; done
+```
