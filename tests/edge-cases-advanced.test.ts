@@ -201,6 +201,11 @@ describe('REGEXP_LINK: edge cases', () => {
     expect(match![1]).toBe('my link');
     expect(match![2]).toBe('https://example.com');
   });
+
+  it('should also match the link portion of image syntax', () => {
+    REGEXP_LINK.lastIndex = 0;
+    expect(REGEXP_LINK.test('![alt text](https://example.com/image.png)')).toBe(true);
+  });
 });
 
 describe('REGEXP_IMAGE: edge cases', () => {
@@ -212,6 +217,7 @@ describe('REGEXP_IMAGE: edge cases', () => {
       '![Unicode alt](image.png)',
       '![special chars: <>&](image.png)',
       '![](image.png)',
+      '![alt text](https://example.com/image.gif "image title")',
     ];
 
     it('should match valid image patterns', () => {
@@ -295,6 +301,7 @@ describe('REGEXP_ITALIC: edge cases', () => {
       ' _italic text_ ',
       '> *italic after blockquote marker* ',
       ' *Unicode cafe* ',
+      '<strong>*italic inside HTML tags*</strong>',
     ];
 
     it('should match valid emphasis patterns', () => {
@@ -576,6 +583,7 @@ describe('REGEXP_EMPTY_BLOCKQUOTE: edge cases', () => {
   describe('valid patterns', () => {
     const validInputs: string[] = [
       '</blockquote><blockquote>',
+      '<p>text</p></blockquote><blockquote><p>more</p>',
     ];
 
     it('should match empty blockquote HTML tags', () => {
@@ -590,6 +598,8 @@ describe('REGEXP_EMPTY_BLOCKQUOTE: edge cases', () => {
     const invalidInputs: string[] = [
       '<blockquote></blockquote>',
       '<blockquote>content</blockquote>',
+      '</blockquote> <blockquote>',
+      '> blockquote',
       'plain text',
       '',
     ];
@@ -625,6 +635,7 @@ describe('REGEXP_UL_LIST: edge cases', () => {
   describe('invalid patterns', () => {
     const invalidInputs: string[] = [
       'Item 1',
+      '1. First item\n2. Second item',
       'plain text',
       '',
     ];
@@ -660,6 +671,7 @@ describe('REGEXP_OL_LIST: edge cases', () => {
   describe('invalid patterns', () => {
     const invalidInputs: string[] = [
       'Item 1',
+      '* Unordered item',
       'plain text',
       '',
     ];
@@ -692,6 +704,8 @@ describe('REGEXP_EMPTY_UL: edge cases', () => {
     const invalidInputs: string[] = [
       '<ul></ul>',
       '<ul>content</ul>',
+      '</ol><ol>',
+      '* item',
       'plain text',
       '',
     ];
@@ -724,6 +738,8 @@ describe('REGEXP_EMPTY_OL: edge cases', () => {
     const invalidInputs: string[] = [
       '<ol></ol>',
       '<ol>content</ol>',
+      '</ul><ul>',
+      '1. item',
       'plain text',
       '',
     ];
