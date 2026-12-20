@@ -12,7 +12,7 @@ npm install
 
 ```bash
 npm run build        # tsup → dist/
-npm test             # vitest run (tests/**/*.test.ts)
+npm test             # vitest run
 npm run test:coverage
 npm run typecheck
 npm run lint
@@ -35,8 +35,9 @@ Do not put a `.js` mirror next to a `.ts` file.
 
 ## Tests
 
-The live suite is **Vitest**. Only `tests/**/*.test.ts` is collected.
-Leftover `tests/**/*.test.js` files are not part of CI.
+The live suite is **Vitest**. It collects `tests/**/*.test.ts` and
+`packages/*/tests/**/*.test.ts`, except `tests/real-world-fixtures.test.ts`,
+which runs separately via `npm run test:fixtures`.
 
 ## Pull requests
 
