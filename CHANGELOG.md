@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.2.13
+
+### Patch Changes
+
+- a49b40e: Fix fenced code blocks not being detected when the closing fence is followed by a CRLF (Windows) line ending.
+- bea58f5: chore(deps): update dependency @changesets/cli to v3.2.0 (#474)
+- 060fbc4: chore(deps): update dependency turbo to v2.11.17 (#476)
+
 ## 2.2.12
 
 ### Patch Changes
