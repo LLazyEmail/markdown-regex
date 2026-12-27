@@ -79,7 +79,7 @@ describe('salvaged legacy samples', () => {
       expect(result.headers.length).toBeGreaterThanOrEqual(2);
       expect(result.links.length).toBeGreaterThanOrEqual(1);
       expect(result.images.length).toBeGreaterThanOrEqual(1);
-      expect(result.strong.length + result.italic.length).toBeGreaterThan(0);
+      expect(result.bold.length + result.italic.length).toBeGreaterThan(0);
     });
 
     it('extractLinks / extractImages / extractHeaders return structured data', () => {
@@ -118,9 +118,9 @@ describe('salvaged legacy samples', () => {
   });
 
   describe('CONTENT_SNIPPETS (realistic multi-element samples)', () => {
-    it('em snippet contains italic and strong', () => {
+    it('em snippet contains italic and bold', () => {
       const result = extract(CONTENT_SNIPPETS.em);
-      expect(result.italic.length + result.strong.length).toBeGreaterThan(0);
+      expect(result.italic.length + result.bold.length).toBeGreaterThan(0);
     });
 
     it('header snippet yields headers and a link', () => {
@@ -134,7 +134,7 @@ describe('salvaged legacy samples', () => {
       const links = extractLinks(CONTENT_SNIPPETS.br);
       const result = extract(CONTENT_SNIPPETS.br);
       expect(links.length).toBeGreaterThanOrEqual(2);
-      expect(result.strong.length).toBeGreaterThan(0);
+      expect(result.bold.length).toBeGreaterThan(0);
     });
   });
 });
