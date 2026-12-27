@@ -54,7 +54,7 @@ export const REGEXP_CUSTOM_BLOCK =
 
 /** Fenced code — same shape as core, inlined to avoid a hard package cycle at source. */
 const REGEXP_FENCED_CODE =
-  /(?:^|\n)(`{3,}|~{3,})([\w-]*)\r?\n([\s\S]*?)\r?\n\1(?=\n|$)/g;
+  /(?:^|\n)(`{3,}|~{3,})([\w-]*)\r?\n([\s\S]*?)\r?\n\1(?=\r?\n|\r|$)/g;
 
 /**
  * Extract flat `:::name ... :::` containers.
