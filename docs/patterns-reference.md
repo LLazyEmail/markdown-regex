@@ -60,7 +60,7 @@ In the tables, `\|` is an escaped pipe inside the pattern source.
 | `REGEXP_HR`           | `^(-{5,}\|\*{5,}\|_{5,})\s*$`                                             | `gm`  | [1] rule characters                                    |
 | `REGEXP_UL_LIST`      | `(?:^\|\r\n\|\r\|\n)(?:\s{4})?\*(.*)`                                     | `gm`  | [1] item text                                          |
 | `REGEXP_OL_LIST`      | `(?:^\|\r\n\|\r\|\n)\d+\.(.*)`                                            | `gm`  | [1] item text                                          |
-| `REGEXP_FENCED_CODE`  | ``(?:^\|\n)(`{3,}\|~{3,})([\w-]*)\r?\n([\s\S]*?)\r?\n\1(?=\n\|$)``        | `g`   | [1] fence run, [2] language, [3] body                  |
+| `REGEXP_FENCED_CODE`  | ``(?:^\|\n)(`{3,}\|~{3,})([\w-]*)\r?\n([\s\S]*?)\r?\n\1(?=\r?\n\|\r\|$)`` | `g`   | [1] fence run, [2] language, [3] body                  |
 | `REGEXP_HTML`         | `<\/?[a-z][\w-]*(?:\s+[\w-]+(?:=(?:"[^"]*"\|'[^']*'\|[^\s>]+))?)*\s*\/?>` | `gi`  | none                                                   |
 | `REGEXP_CUSTOM_BLOCK` | `^:::([A-Za-z][\w-]*)[ \t]*\r?\n([\s\S]*?)\r?\n:::[ \t]*$`                | `gm`  | [1] block name, [2] body                               |
 
@@ -169,10 +169,8 @@ the document or after `\n`, closed by the same fence run (`\1`).
 - Caveats:
   - The language is `[\w-]*`, so an info string with a space or braces
     (for example a `js {1}` info string or `~~~python title`) prevents the match.
-  - On the current `main`, the closing lookahead is `(?=\n|$)`, so a closing
-    fence followed by `\r\n` (Windows line endings) is not recognised. Open
-    PR #483 changes this lookahead to `(?=\r?\n|\r|$)`; update this paragraph
-    when that lands.
+  - The closing lookahead is `(?=\r?\n|\r|$)`, so a closing fence is
+    recognised with `\n`, `\r\n`, or `\r` line endings.
   - The body is lazy, but the closing fence must be the same run captured in
     `[1]`, so a four-backtick fence can contain a three-backtick line.
 
