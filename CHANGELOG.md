@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.2.14
+
+### Patch Changes
+
+- 2b92076: chore(deps): update dependency prettier to v3.10.3 (#475)
+
 ## 2.2.13
 
 ### Patch Changes
