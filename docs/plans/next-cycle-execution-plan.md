@@ -135,15 +135,19 @@ touches `docs/plans/next-cycle-execution-plan.md`.
 ### Recommended order
 
 1. **This plan PR**, whenever convenient. It shares no files with any open PR.
-2. **#473** — approve its waiting workflow runs, merge when green.
-3. **Close #463** without merging, after confirming `main` no longer locks
+2. **#478** — refresh the `vite` update from current `main` and merge when green.
+   Prioritize this update because `main` still locks `vite@8.3.5`. If #478
+   cannot be refreshed immediately, continue with the next items and merge
+   #478 as soon as it is ready.
+3. **#473** — refresh its lockfile if needed, approve its waiting workflow runs,
+   and merge when green.
+4. **Close #463** without merging, after confirming `main` no longer locks
    `minimatch@11.0.8`.
-4. **#468** — refresh its lockfile, approve or rerun workflows, merge when green.
-5. **#487** — refresh if needed and merge when green.
-6. **#482** — refresh its lockfile against the new ESLint version and merge when
+5. **#468** — refresh its lockfile, approve or rerun workflows, merge when green.
+6. **#487** — refresh if needed and merge when green.
+7. **#482** — refresh its lockfile against the new ESLint version and merge when
    green. Keep 8.77.0 unless Renovate proposes a newer version and that version
    passes CI.
-7. **#478** — refresh the `vite` update from current `main` and merge when green.
 8. **#492, last** — wait for Changesets to include all merged changesets, approve
    its workflow runs, and merge when green. Merging it publishes to npm.
 
