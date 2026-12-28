@@ -72,15 +72,15 @@ Requires **Node.js 20+**. CI builds on **Node 20, 22, and 24**.
 
 ## Status and versions
 
-The [npm version](https://www.npmjs.com/package/markdown-regex) and [GitHub release](https://github.com/LLazyEmail/markdown-regex/releases) badges above are the live values. As of this writing that is **2.2.2**.
+The [npm version](https://www.npmjs.com/package/markdown-regex) and [GitHub release](https://github.com/LLazyEmail/markdown-regex/releases) badges above are the live values. As of this writing that is **2.2.14**.
 
 | Channel | Version | Notes |
 |---|---|---|
-| npm `latest` | **2.2.2** | TypeScript, ESM + CJS, provenance-signed. The 2.2.x line includes the `frontmatter`, `blocks` and `email` subpaths. |
-| GitHub `main` | **2.2.2** | Same release line. Unreleased Changesets ship in the next [*Version packages*](#releases) PR. |
+| npm `latest` | **2.2.14** | TypeScript, ESM + CJS, provenance-signed. The 2.2.x line includes the `frontmatter`, `blocks` and `email` subpaths. |
+| GitHub `main` | **2.2.14** | Same release line. Unreleased Changesets ship in the next [*Version packages*](#releases) PR. |
 | Package name | `markdown-regex` | Same name on GitHub and npm |
 
-The earlier figures in this table (**2.1.1** on npm and **2.2.0** on `main`) were written before 2.2.2 shipped: 2.1.1 was the first TypeScript provenance release, and 2.2.0 introduced the subpaths.
+Earlier figures in this table (2.1.1, 2.2.0, 2.2.2) were written before later 2.2.x releases shipped. 2.1.1 was the first TypeScript provenance release; 2.2.0 introduced the subpaths.
 
 ```bash
 npm install markdown-regex
