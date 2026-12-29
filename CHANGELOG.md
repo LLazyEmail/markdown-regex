@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.2.16
+
+### Patch Changes
+
+- ce26995: fix(deps): update Vite from 8.3.5 to 8.4.6 to resolve Dependabot alert #277
+
 ## 2.2.15
 
 ### Patch Changes
