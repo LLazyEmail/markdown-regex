@@ -1,5 +1,37 @@
 # @markdown-regex/core
 
+## 2.2.16
+
+No changes in this release.
+
+## 2.2.15
+
+No changes in this release.
+
+## 2.2.14
+
+No changes in this release.
+
+## 2.2.13
+
+No changes in this release.
+
+## 2.2.12
+
+No changes in this release.
+
+## 2.2.11
+
+No changes in this release.
+
+## 2.2.10
+
+No changes in this release.
+
+## 2.2.9
+
+No changes in this release.
+
 ## 2.2.8
 
 No changes in this release.

@@ -72,15 +72,15 @@ Requires **Node.js 20+**. CI builds on **Node 20, 22, and 24**.
 
 ## Status and versions
 
-The [npm version](https://www.npmjs.com/package/markdown-regex) and [GitHub release](https://github.com/LLazyEmail/markdown-regex/releases) badges above are the live values. As of this writing that is **2.2.2**.
+The [npm version](https://www.npmjs.com/package/markdown-regex) and [GitHub release](https://github.com/LLazyEmail/markdown-regex/releases) badges above are the live values. As of this writing that is **2.2.14**.
 
 | Channel | Version | Notes |
 |---|---|---|
-| npm `latest` | **2.2.2** | TypeScript, ESM + CJS, provenance-signed. The 2.2.x line includes the `frontmatter`, `blocks` and `email` subpaths. |
-| GitHub `main` | **2.2.2** | Same release line. Unreleased Changesets ship in the next [*Version packages*](#releases) PR. |
+| npm `latest` | **2.2.14** | TypeScript, ESM + CJS, provenance-signed. The 2.2.x line includes the `frontmatter`, `blocks` and `email` subpaths. |
+| GitHub `main` | **2.2.14** | Same release line. Unreleased Changesets ship in the next [*Version packages*](#releases) PR. |
 | Package name | `markdown-regex` | Same name on GitHub and npm |
 
-The earlier figures in this table (**2.1.1** on npm and **2.2.0** on `main`) were written before 2.2.2 shipped: 2.1.1 was the first TypeScript provenance release, and 2.2.0 introduced the subpaths.
+Earlier figures in this table (2.1.1, 2.2.0, 2.2.2) were written before later 2.2.x releases shipped. 2.1.1 was the first TypeScript provenance release; 2.2.0 introduced the subpaths.
 
 ```bash
 npm install markdown-regex
@@ -170,6 +170,11 @@ Copy-paste samples under [`examples/recipes/`](./examples/recipes/):
 - Links → JSON: `examples/recipes/links-only.mjs`
 - Header TOC: `examples/recipes/toc-headers.mjs`
 - Code-aware vs raw regex: `examples/recipes/strip-code-then-match.mjs`
+- Frontmatter + custom blocks: `examples/recipes/frontmatter-and-blocks.mjs`
+- Docs audit (missing alt text, duplicate headers, skipped levels): `examples/recipes/doc-audit.mjs`
+- Shared `.lastIndex` vs regex factories: `examples/recipes/fresh-regex-factories.mjs`
+- JSON CLI in a shell script: `examples/recipes/cli-usage.sh`
+- Overview of all runnable examples: [`examples/basic-usage.js`](./examples/basic-usage.js) · [`examples/recipes/README.md`](./examples/recipes/README.md)
 
 ## CLI
 

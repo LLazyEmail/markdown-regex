@@ -10,6 +10,14 @@ import {
   REGEXP_ITALIC,
   REGEXP_BR,
   REGEXP_OL_LIST,
+  REGEXP_DEL,
+  REGEXP_Q,
+  REGEXP_CODE,
+  REGEXP_BLOCKQUOTE,
+  REGEXP_HR,
+  REGEXP_EMPTY_BLOCKQUOTE,
+  REGEXP_EMPTY_UL,
+  REGEXP_EMPTY_OL,
 } from '../src/index';
 import { describe, it, expect,afterEach } from 'vitest';
 function fixturePath(): string {
@@ -100,6 +108,25 @@ describe('source-fullcodetest.md fixture', () => {
   describe('lists', () => {
     it('OL matcher returns an array', () => {
       expect(Array.isArray(matches(REGEXP_OL_LIST, content))).toBe(true);
+    });
+  });
+
+  describe('no false positives', () => {
+    it('finds no strikethrough, custom quote or inline code', () => {
+      expect(matches(REGEXP_DEL, content)).toEqual([]);
+      expect(matches(REGEXP_Q, content)).toEqual([]);
+      expect(matches(REGEXP_CODE, content)).toEqual([]);
+    });
+
+    it('finds no blockquote or horizontal rule (dividers are ***)', () => {
+      expect(matches(REGEXP_BLOCKQUOTE, content)).toEqual([]);
+      expect(matches(REGEXP_HR, content)).toEqual([]);
+    });
+
+    it('finds no HTML cleanup targets', () => {
+      expect(matches(REGEXP_EMPTY_BLOCKQUOTE, content)).toEqual([]);
+      expect(matches(REGEXP_EMPTY_UL, content)).toEqual([]);
+      expect(matches(REGEXP_EMPTY_OL, content)).toEqual([]);
     });
   });
 

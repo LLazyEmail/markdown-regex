@@ -1,5 +1,58 @@
 # Changelog
 
+## 2.2.16
+
+### Patch Changes
+
+- ce26995: fix(deps): update Vite from 8.3.5 to 8.4.6 to resolve Dependabot alert #277
+
+## 2.2.15
+
+### Patch Changes
+
+- 4652761: chore(deps): update dependency @types/node to v26.6.12 (#471)
+- 70c9206: chore(deps): update dependency eslint to v10.17.0 (#473)
+- 388be3c: chore(deps): update dependency typescript-eslint to v8.77.0 (#482)
+- d9175e8: chore(deps): update dependency globals to v17.15.1 (#487)
+
+## 2.2.14
+
+### Patch Changes
+
+- 2b92076: chore(deps): update dependency prettier to v3.10.3 (#475)
+
+## 2.2.13
+
+### Patch Changes
+
+- a49b40e: Fix fenced code blocks not being detected when the closing fence is followed by a CRLF (Windows) line ending.
+- bea58f5: chore(deps): update dependency @changesets/cli to v3.2.0 (#474)
+- 060fbc4: chore(deps): update dependency turbo to v2.11.17 (#476)
+
+## 2.2.12
+
+### Patch Changes
+
+- b076cca: chore(deps): update dependency typescript-eslint to v8.75.0 (#465)
+
+## 2.2.11
+
+### Patch Changes
+
+- 7c3c5c1: chore(deps): update dependency globals to v17.15.0 (#456)
+
+## 2.2.10
+
+### Patch Changes
+
+- ec7fc75: chore(deps): bump cross-spawn from 7.0.6 to 7.1.2 (#459)
+
+## 2.2.9
+
+### Patch Changes
+
+- 76bfa2b: chore(deps): update dependency glob to v15.0.2 (#464)
+
 ## 2.2.8
 
 ### Patch Changes

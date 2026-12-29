@@ -99,3 +99,34 @@ Only the public `markdown-regex` package is published; private workspace package
 
 Drop a folder under `fixtures/real-world/<name>/` with `input.md`, then run `pnpm test:fixtures:update`.
 See `fixtures/README.md`. Suite is separate from unit tests (`pnpm test`).
+
+## Runnable examples
+
+`examples/` holds runnable samples that import the **built** package from `dist/`,
+so run `pnpm run build` first:
+
+- `examples/basic-usage.js` — every `REGEXP_*` constant via `String.prototype.match`.
+- `examples/mcp-tool-shape.ts` — MCP-style tool returning JSON text content (covered by `tests/mcp-tool-shape.test.ts`).
+- `examples/recipes/` — copy-paste recipes; see [`examples/recipes/README.md`](./examples/recipes/README.md).
+  `frontmatter-and-blocks.mjs`, `doc-audit.mjs`, `fresh-regex-factories.mjs` and
+  `cli-usage.sh` assert their expected output and exit non-zero on drift.
+
+To smoke-test them after a build:
+
+```bash
+for f in examples/recipes/*.mjs examples/*.js; do node "$f" > /dev/null || echo "FAILED $f"; done
+```
+
+## PR hygiene for agents (stacked PRs preferred)
+
+Prefer many small, focused PRs over one large change. A series of 10–15 mergeable PRs is better than a single PR that touches dozens of files.
+
+Rules:
+
+- **Do not delete large sets of files in one PR.** If a cleanup would remove more than a handful of files (or an entire directory of samples/fixtures/tests), first open a PR that salvages the useful content into the current project setup (TypeScript fixtures, modern tests, recipes, or examples). Only after that salvage PR is merged should a follow-up PR remove the obsolete files.
+- **Prefer stacked / sequential PRs.** Break work into independent, reviewable steps. Each PR should have a single purpose (add fixtures, migrate one suite, delete one category of dead files, update docs, etc.).
+- **Keep each PR small.** Aim for a diff that can be reviewed in one sitting. If a change would exceed ~15–20 files or mix unrelated concerns, split it.
+- **When retiring legacy code**, explicitly migrate still-valid cases and preserve valuable samples before deletion. Document what was intentionally not migrated (and why) in the PR body.
+- **Update agent docs** (this file, SKILL.md, llms.txt) when the preferred workflow changes.
+
+This keeps the review surface small, preserves institutional knowledge, and lets maintainers merge progress step by step.

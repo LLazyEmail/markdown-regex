@@ -38,7 +38,7 @@ jobs:
 
       - name: Create Version PR, or tag + GitHub Release after it merges
         id: changesets
-        uses: changesets/action@v2.1.2
+        uses: changesets/action@v2.2.0
         with:
           version-script: pnpm run version-packages
           publish-script: pnpm exec changeset git-tag
