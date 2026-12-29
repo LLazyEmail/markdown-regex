@@ -17,6 +17,12 @@ minimumReleaseAgeExclude:
   - "@turbo/*"
   - typescript-eslint
   - "@typescript-eslint/*"
+  # Common lockfile / glob ecosystem packages that Renovate updates often
+  # and that have been hitting the default 1-day minimumReleaseAge.
+  - glob
+  - minimatch
+  - path-scurry
+  - "@isaacs/*"
 
 # eslint 10 still pins minimatch@^10; force the patched 11.x line until it
 # moves (Dependabot alert #271, security update not possible via the tree).
