@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.2.15
+
+### Patch Changes
+
+- 4652761: chore(deps): update dependency @types/node to v26.6.12 (#471)
+- 70c9206: chore(deps): update dependency eslint to v10.17.0 (#473)
+- 388be3c: chore(deps): update dependency typescript-eslint to v8.77.0 (#482)
+- d9175e8: chore(deps): update dependency globals to v17.15.1 (#487)
+
 ## 2.2.14
 
 ### Patch Changes
