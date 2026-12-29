@@ -41,7 +41,9 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Fetch the PR base
-        run: git fetch origin "${{ github.base_ref }}" --depth=1
+        # Full history so scripts/add-bot-changeset.sh can compute
+        # origin/<base>...HEAD (shallow --depth=1 often has no merge base).
+        run: git fetch origin "${{ github.base_ref }}"
 
       - name: Configure git
         run: |
