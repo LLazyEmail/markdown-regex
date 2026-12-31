@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.2.17
+
+### Patch Changes
+
+- 5b03f69: chore(deps): update dependency turbo to v2.11.18 (#499)
+
 ## 2.2.16
 
 ### Patch Changes
