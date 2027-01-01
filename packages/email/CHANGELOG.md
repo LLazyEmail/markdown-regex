@@ -1,5 +1,9 @@
 # @markdown-regex/email
 
+## 2.2.18
+
+No changes in this release.
+
 ## 2.2.17
 
 No changes in this release.

@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.2.18
+
+### Patch Changes
+
+- 2aef282: chore(deps): bump minimatch from 11.0.10 to 11.0.31 (#504)
+- 71e0a45: chore(deps): update dependency turbo to v2.11.19 (#507)
+
 ## 2.2.17
 
 ### Patch Changes
